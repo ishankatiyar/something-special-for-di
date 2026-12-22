@@ -53,7 +53,13 @@ export function MusicPlayer({ visible }: { visible: boolean }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [visible]);
 
-  useEffect(() => () => engineRef.current?.dispose(), []);
+  useEffect(
+    () => () => {
+      engineRef.current?.dispose();
+      engineRef.current = null;
+    },
+    [],
+  );
 
   if (!music.enabled) return null;
 

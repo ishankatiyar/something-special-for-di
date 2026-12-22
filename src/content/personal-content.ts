@@ -37,7 +37,7 @@ export const content: SiteContent = {
 
   signature: {
     closing: "With love,",
-    name: "Your little brother",
+    name: "Your little ishu",
   },
 
   /* ─────────────── Chapter 1 · A Little Surprise for You ─────────────── */
@@ -403,7 +403,7 @@ I couldn't end it without one more thing.
   /* ─────────────── Music ─────────────── */
   music: {
     enabled: true,
-    // src: "/music/bansuri.mp3",   // ✍️ optional: your own licensed recording
+    src: "/music/bansuri.mp3",
     volume: 0.5,
     label: "Gentle bansuri",
   },

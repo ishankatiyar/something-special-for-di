@@ -240,16 +240,58 @@ export class BansuriSynth implements MusicEngine {
   }
 }
 
-/** Plays your own audio file (set `music.src`) with gentle fades. */
+/**
+ * Plays your own audio file (set `music.src`) with gentle fades.
+ *
+ * The sound is routed through a Web Audio gain node, because iPhone Safari
+ * ignores `audio.volume`: without this the music would start at full volume
+ * and stop abruptly there. Browsers without Web Audio fall back to `audio.volume`.
+ */
 export class FileAudio implements MusicEngine {
   private audio: HTMLAudioElement;
   private fadeFrame: number | null = null;
+  private ctx: AudioContext | null = null;
+  private gain: GainNode | null = null;
+  private pauseTimeout: ReturnType<typeof setTimeout> | null = null;
+  private webAudioFailed = false;
 
   constructor(src: string) {
     this.audio = new Audio(src);
     this.audio.loop = true;
-    this.audio.preload = "none";
+    this.audio.preload = "none"; // the file downloads only when she presses play
     this.audio.volume = 0;
+  }
+
+  /** Connect audio element → gain → speakers, once. Returns false if unavailable. */
+  private ensureGraph() {
+    if (this.gain) return true;
+    if (this.webAudioFailed) return false;
+    try {
+      const Ctx =
+        window.AudioContext || (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+      if (!Ctx) throw new Error("no Web Audio");
+      const ctx = new Ctx();
+      const source = ctx.createMediaElementSource(this.audio);
+      const gain = ctx.createGain();
+      gain.gain.value = 0;
+      source.connect(gain).connect(ctx.destination);
+      this.audio.volume = 1; // the gain node does the fading now
+      this.ctx = ctx;
+      this.gain = gain;
+      return true;
+    } catch {
+      this.webAudioFailed = true;
+      return false;
+    }
+  }
+
+  private rampGain(target: number, seconds: number) {
+    const ctx = this.ctx!;
+    const g = this.gain!.gain;
+    const now = ctx.currentTime;
+    g.cancelScheduledValues(now);
+    g.setValueAtTime(g.value, now);
+    g.linearRampToValueAtTime(target, now + seconds);
   }
 
   private fadeTo(target: number, ms: number, done?: () => void) {
@@ -266,16 +308,39 @@ export class FileAudio implements MusicEngine {
   }
 
   async start(volume: number) {
-    await this.audio.play();
-    this.fadeTo(volume, 2500);
+    if (this.pauseTimeout) {
+      clearTimeout(this.pauseTimeout);
+      this.pauseTimeout = null;
+    }
+    if (this.ensureGraph()) {
+      await this.ctx!.resume();
+      await this.audio.play();
+      this.rampGain(volume, 2.5); // fade in
+    } else {
+      await this.audio.play();
+      this.fadeTo(volume, 2500);
+    }
   }
 
   stop() {
-    this.fadeTo(0, 1500, () => this.audio.pause());
+    if (this.gain) {
+      this.rampGain(0, 1.5); // fade out, then pause
+      if (this.pauseTimeout) clearTimeout(this.pauseTimeout);
+      this.pauseTimeout = setTimeout(() => {
+        this.audio.pause();
+        this.pauseTimeout = null;
+      }, 1600);
+    } else {
+      this.fadeTo(0, 1500, () => this.audio.pause());
+    }
   }
 
   dispose() {
     if (this.fadeFrame) cancelAnimationFrame(this.fadeFrame);
+    if (this.pauseTimeout) clearTimeout(this.pauseTimeout);
     this.audio.pause();
+    void this.ctx?.close();
+    this.ctx = null;
+    this.gain = null;
   }
 }
