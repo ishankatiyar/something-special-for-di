@@ -530,10 +530,6 @@ Shreeji ki pyari sakhi, apna khayal rakhna. 🥹🤍
       icon: "sparkles",
       message: `${nickname},
 
-I couldn't end it without one more thing.
-
-Pyari Di ✨,
-
 If Shreeji blesses us with the opportunity, I wish to visit Dhaam with you again, walk through the little lanes of Vrindavan, sing her name together, and spend hours in her presence without worrying about the world outside.
 
 Tab tak, Shreeji se bas yahi prarthana hai ki woh hum dono ko baar-baar apne Dhaam bulati rahein.
