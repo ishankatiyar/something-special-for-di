@@ -10,7 +10,7 @@ import { LetterProvider } from "./LetterContext";
 import { LettersChapter } from "./LettersChapter";
 import { MemoryGallery } from "./MemoryGallery";
 import { MessageJar } from "./MessageJar";
-import { MusicPlayer } from "./MusicPlayer";
+import { MusicPlayer, useMusic } from "./MusicPlayer";
 import { PetalFall } from "./PetalFall";
 import { PrayerTree } from "./PrayerTree";
 import { SpiritualHero } from "./SpiritualHero";
@@ -40,6 +40,7 @@ const chapters: Chapter[] = [
 export function Experience() {
   const [opened, setOpened] = useState(false);
   const [petals, setPetals] = useState(false);
+  const music = useMusic();
 
   // Keep the page still while the welcome screen is showing.
   useEffect(() => {
@@ -53,6 +54,8 @@ export function Experience() {
   }, [petals]);
 
   const open = () => {
+    // Start the music inside this tap — phones block sound started any later.
+    music.startOnOpen();
     window.scrollTo(0, 0);
     setOpened(true);
     setPetals(true);
@@ -82,7 +85,7 @@ export function Experience() {
         )}
 
         {petals && <PetalFall />}
-        <MusicPlayer visible={opened} />
+        <MusicPlayer visible={opened} playing={music.playing} onToggle={music.toggle} />
       </LetterProvider>
     </MotionConfig>
   );

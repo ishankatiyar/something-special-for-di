@@ -403,6 +403,7 @@ I couldn't end it without one more thing.
   /* ─────────────── Music ─────────────── */
   music: {
     enabled: true,
+    autoPlay: true, // starts when she opens the surprise; set false to let her choose
     src: "/music/bansuri.mp3",
     volume: 0.5,
     label: "Gentle bansuri",

@@ -313,8 +313,10 @@ export class FileAudio implements MusicEngine {
       this.pauseTimeout = null;
     }
     if (this.ensureGraph()) {
-      await this.ctx!.resume();
-      await this.audio.play();
+      // Call both before awaiting anything, so they happen inside her tap.
+      const resumed = this.ctx!.resume();
+      const played = this.audio.play();
+      await Promise.all([resumed, played]);
       this.rampGain(volume, 2.5); // fade in
     } else {
       await this.audio.play();

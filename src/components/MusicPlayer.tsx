@@ -8,15 +8,17 @@ import { BansuriSynth, FileAudio, type MusicEngine } from "@/lib/bansuri";
 import { usePersistentState } from "@/lib/storage";
 
 /**
- * A small, elegant music toggle. Music is always off until she chooses it;
- * if she turned it on during a previous visit, it gently resumes once she
- * opens the surprise again.
+ * Music state for the whole experience.
+ *
+ * Phones only allow sound to start inside a tap, so `startOnOpen` and
+ * `toggle` must be called directly from a click handler (the "Open Your
+ * Surprise" button and the music button), never from an effect.
  */
-export function MusicPlayer({ visible }: { visible: boolean }) {
+export function useMusic() {
   const { music } = content;
-  const [wantsMusic, setWantsMusic] = usePersistentState("music-on", false);
+  // Her last choice is remembered; on her first visit it follows `music.autoPlay`.
+  const [wantsMusic, setWantsMusic] = usePersistentState("music-on", music.autoPlay);
   const [playing, setPlaying] = useState(false);
-  const [showTip, setShowTip] = useState(false);
   const engineRef = useRef<MusicEngine | null>(null);
 
   const engine = () => {
@@ -26,32 +28,30 @@ export function MusicPlayer({ visible }: { visible: boolean }) {
     return engineRef.current;
   };
 
-  // Start / stop following her choice — only after the surprise is open.
-  useEffect(() => {
-    if (!visible) return;
-    if (wantsMusic && !playing) {
-      engine()
-        .start(music.volume)
-        .then(() => setPlaying(true))
-        .catch(() => setPlaying(false));
-    } else if (!wantsMusic && playing) {
+  const play = () => {
+    engine()
+      .start(music.volume)
+      .then(() => setPlaying(true))
+      // If the browser still blocks it, the button simply stays off.
+      .catch(() => setPlaying(false));
+  };
+
+  /** Call from the "Open Your Surprise" click. */
+  const startOnOpen = () => {
+    if (music.enabled && wantsMusic) play();
+  };
+
+  /** Call from the music button's click. */
+  const toggle = () => {
+    if (playing) {
       engine().stop();
       setPlaying(false);
+      setWantsMusic(false);
+    } else {
+      play();
+      setWantsMusic(true);
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [visible, wantsMusic]);
-
-  // A one-time, quiet hint that music exists.
-  useEffect(() => {
-    if (!visible || wantsMusic) return;
-    const show = setTimeout(() => setShowTip(true), 2500);
-    const hide = setTimeout(() => setShowTip(false), 9500);
-    return () => {
-      clearTimeout(show);
-      clearTimeout(hide);
-    };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [visible]);
+  };
 
   useEffect(
     () => () => {
@@ -60,6 +60,31 @@ export function MusicPlayer({ visible }: { visible: boolean }) {
     },
     [],
   );
+
+  return { playing, startOnOpen, toggle };
+}
+
+interface Props {
+  visible: boolean;
+  playing: boolean;
+  onToggle: () => void;
+}
+
+/** A small, elegant music button in the corner. */
+export function MusicPlayer({ visible, playing, onToggle }: Props) {
+  const { music } = content;
+  const [showTip, setShowTip] = useState(false);
+
+  // A quiet hint that music exists, shown only if it isn't already playing.
+  useEffect(() => {
+    if (!visible) return;
+    const show = setTimeout(() => setShowTip(true), 2500);
+    const hide = setTimeout(() => setShowTip(false), 9500);
+    return () => {
+      clearTimeout(show);
+      clearTimeout(hide);
+    };
+  }, [visible]);
 
   if (!music.enabled) return null;
 
@@ -93,7 +118,7 @@ export function MusicPlayer({ visible }: { visible: boolean }) {
             type="button"
             onClick={() => {
               setShowTip(false);
-              setWantsMusic(!wantsMusic);
+              onToggle();
             }}
             aria-label={label}
             aria-pressed={playing}

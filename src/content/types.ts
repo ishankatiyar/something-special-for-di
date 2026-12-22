@@ -75,6 +75,11 @@ export interface MusicConfig {
   /** Show the music toggle at all. */
   enabled: boolean;
   /**
+   * Start the music when she taps "Open Your Surprise".
+   * If she turns it off, that choice is remembered for her next visit.
+   */
+  autoPlay: boolean;
+  /**
    * Optional path to your own audio file in /public (e.g. "/music/bansuri.mp3").
    * Only use music you have permission to use.
    * When empty, a gentle bansuri-style melody is composed live in the browser
