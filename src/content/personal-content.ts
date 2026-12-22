@@ -53,7 +53,7 @@ export const content: SiteContent = {
     subtitle:
       "Some feelings are too precious for ordinary words, so I made a little world to hold them.",
     introduction:
-      "Sometimes, Kanha brings certain people into our lives without telling us how precious they are going to become. Perhaps you are one of those little blessings in mine.",
+      "Sometimes, Kanha brings certain people into our lives without telling us how precious they are. Perhaps you are one of those little blessings in mine.",
     scrollHint: "Walk a little further",
   },
 
@@ -69,9 +69,23 @@ export const content: SiteContent = {
         icon: "sparkles",
         message: `${nickname},
 
-You have a way of making ordinary days feel softer. You notice things other people miss, and you care about people in ways they never even see.
+You are special not because of something extraordinary you have done, but because of the beautiful person you are.
 
-[Replace this with your own reasons — the little things only you know about her.]`,
+It's the gentleness in your heart, the innocence in your smile, the warmth in your words, and the way you care about others.
+
+It's the way your eyes light up when you talk about Shreeji, the happiness on your face after having darshan, and the love you carry in your heart for Kanha.
+
+There is something so beautiful about seeing someone love Shreeji with such devotion.
+
+You are special because, without even trying, you made me feel the warmth of having an elder sister.
+
+And Pyari Di, you don't have to do anything to be special. You don't have to be strong all the time, keep everyone happy, or have everything figured out. You are equally precious on the days when you are tired, quiet, confused, or simply not yourself.
+
+I wish you could sometimes see yourself through my eyes. Perhaps then you would realise how precious a soul you are.
+
+Some relationships aren't given to us by birth but are gifted to us by Kanha. And I believe our bond is one of those beautiful little gifts.
+
+You are my Pyari Di, and above all, Shreeji ki pyari sakhi. What could be more beautiful than that? 🥹🤍`,
       },
       {
         id: "things-i-never-tell-you", // ✍️ SAMPLE
@@ -79,11 +93,26 @@ You have a way of making ordinary days feel softer. You notice things other peop
         icon: "mail",
         message: `${nickname},
 
-I don't say it often — maybe I never say it at all — but I look up to you more than you know.
+There are so many little things I wish I could tell you, but somehow, I never find the right words.
 
-When I am unsure, I think about how you would handle it. When I am proud of something, a part of me wants you to be the first to know.
+I never tell you how happy I get when I see you happy. I still remember how cheerful you were after having darshan of Radhavallabh Ju. Seeing that beautiful smile on your face made me happier than I could ever explain. I silently wished that Shreeji would always keep you that happy.
 
-[Write the things you keep in your heart and never say out loud.]`,
+I never tell you how much your little gestures mean to me. A simple message from you, a little concern, or even a few words of reassurance can make an ordinary day feel a little better.
+
+Sometimes, I worry about you more than I express. I wonder whether you have rested enough, and whether something is bothering you that you haven't shared with anyone.
+
+I know I sometimes ask too many questions or send too many messages, and I hope I don't annoy you. It's just my little way of caring for you.
+
+And perhaps the thing I tell you the least is how grateful I am to have you as my sister.
+
+I don't know what good I did for Kanha to bring such a beautiful soul into my life, but I will always be grateful to Him for letting our paths cross.
+
+Whenever I pray for you, I don't ask Shreeji for anything extraordinary. I simply ask her to take care of your heart, keep you close to her lotus feet, and never let that beautiful smile of yours fade away.
+
+You are precious, Pyari Di ✨. Perhaps much more than you realise.
+
+Bas Shreeji ki pyari sakhi hamesha khush rahe. That's all my heart wishes for. 🥹🤍
+`,
       },
       {
         id: "thank-you", // ✍️ SAMPLE
@@ -91,11 +120,25 @@ When I am unsure, I think about how you would handle it. When I am proud of some
         icon: "heart",
         message: `${nickname},
 
-Thank you for every time you listened without judging, every time you worried about me quietly, and every time you made things easier without telling anyone.
+Thank you for every time you quietly worried about me, and every time you made things a little easier without even realising it.
 
-Thank you for being you.
+Thank you for all those sweet cards and messages you sent me on TalkLife. You might not realise how much those little gestures meant to me, but they always brought a smile to my face and warmth to my heart.
 
-[Add the specific moments you are grateful for.]`,
+Thank you for going to Dhaam with me. Those moments of being in Shreeji's presence with you will always hold a special place in my heart.
+
+Thank you for caring for me like a sister, for looking after me, and for making me feel that I have someone I can turn to. 
+
+Thank you for being my safe space, where I can be myself without the fear of being misunderstood. I know I don't always express my emotions well, but your presence means more to me than I could ever put into words.
+
+And above everything else, thank you for simply being there, Pyari Di. ✨
+
+Sometimes, I wonder how beautifully Kanha brings people into our lives. I will always be grateful to Kanha and Shreeji for blessing me with a sister like you.
+
+Thank you for being you, and thank you for being my Pyari Di.
+
+May Shreeji's Pyari Sakhi always keep smiling. 🥹🤍
+
+Thank You, Pyari Di ✨`,
       },
       {
         id: "what-your-presence-means", // ✍️ SAMPLE
@@ -103,9 +146,11 @@ Thank you for being you.
         icon: "home",
         message: `${nickname},
 
-Your presence feels like home. Not a place — a feeling. The feeling that someone is on my side, no matter what.
+You don't always have to say something or do anything for me. Sometimes, just knowing that I have a sister like you brings me comfort.
 
-[Tell her what her presence means to you, in your own words.]`,
+I hope you know that I cherish our bond deeply, and I will always be grateful to Shreeji for making you a part of my little world.
+
+Having you as my pyari di is a blessing I will never take for granted. 🥹🤍`,
       },
       {
         id: "little-things-i-appreciate", // ✍️ SAMPLE
@@ -113,13 +158,11 @@ Your presence feels like home. Not a place — a feeling. The feeling that someo
         icon: "flower",
         message: `${nickname},
 
-A small list, in no particular order:
+I appreciate the childlike happiness on your face whenever you have Shreeji's darshan, the way you talk about Kanha, and the devotion you carry in your heart.
 
-[The way you…]
-[How you always…]
-[That one thing you do when…]
+Perhaps I don't appreciate you enough in words, but please know that your little gestures never go unnoticed.
 
-There are many more. I am still collecting them.`,
+Never lose that beautiful innocence and gentleness of yours, pyari di. They make you so beautifully you. 🥹🤍`,
       },
       {
         id: "things-i-wish-you-knew", // ✍️ SAMPLE
@@ -127,11 +170,13 @@ There are many more. I am still collecting them.`,
         icon: "feather",
         message: `${nickname},
 
-I wish you knew how often you are thought of with love — on days when you feel unseen, too.
+I wish you knew that you don't always have to be strong. You are allowed to feel tired, to have difficult days, and to let someone else take care of you sometimes.
 
-I wish you knew that you don't have to carry everything alone.
+I wish you knew that you can share your worries with me without ever feeling like a burden. Your little ishu would be just as happy to listen to your sorrows as he is to hear about your happiness.
 
-[Write what you wish she knew.]`,
+And on the days when you forget how precious you are, I hope you remember that you are Shreeji ki pyari sakhi, loved and cherished beyond what words could ever express.
+
+Bas apna bhi utna hi khayal rakha karo, pyari di, jitna aap dusron ka rakhti ho. 🥹🤍`,
       },
       {
         id: "my-favourite-memories", // ✍️ SAMPLE — please write real memories here
@@ -139,11 +184,17 @@ I wish you knew that you don't have to carry everything alone.
         icon: "star",
         message: `${nickname},
 
-[Write about a memory with her that you hold close — where you were, what happened, why it stayed with you.]
+Among all the memories I have with you, going to Dhaam together will always be the closest to my heart.
 
-[Another little memory…]
+I still remember how happy you were after having darshan of Radhavallabh Ju. Aap itne khush the na, pyari di, ki aapko dekh kar hi mujhe itni khushi ho rahi thi. I wish I could preserve that moment forever.
 
-[And one more, if your heart wants to.]`,
+Those little conversations, the sweet cards you sent me on TalkLife, and the moments we spent talking about Kanha and Shreeji are all so precious to me.
+
+Sometimes, the most beautiful memories aren't about the places we visit but about the people we share those moments with.
+
+I pray that Shreeji gives us many more opportunities to visit Dhaam together and create more such beautiful memories.
+
+Aur har baar aapke chehre par wahi pyari si muskaan dekhne ko mile. 🥹🤍`,
       },
       {
         id: "a-promise-from-me", // ✍️ SAMPLE
@@ -151,11 +202,19 @@ I wish you knew that you don't have to carry everything alone.
         icon: "hand",
         message: `${nickname},
 
-I promise to be there — on the good days, and especially on the difficult ones.
+I cannot promise to take away all your sorrows or make every difficult day easier, but I promise to listen whenever you need someone to talk to.
 
-I promise to keep trying to say the things I usually keep inside.
+I promise to celebrate your little joys, respect your silences, and never judge you for what you feel.
 
-[Add your own promise.]`,
+You don't always have to be the caring elder sister. Sometimes, let your little brother take care of you too.
+
+No matter how busy life gets or where our journeys take us, I will always cherish this beautiful bond that Kanha has blessed us with.
+
+And whenever I stand before Shreeji, there will always be a little prayer for your happiness and well-being.
+
+Bas Shreeji se yahi prarthana hai ki unki pyari sakhi ke chehre par hamesha muskaan rahe.
+
+Aur mujhe hamesha aapka pyara sa chhota bhai bane rehne ka saubhagya mile. 🥹🤍`,
       },
     ],
   },
@@ -188,11 +247,17 @@ I promise to keep trying to say the things I usually keep inside.
         icon: "cloud",
         message: `${nickname},
 
-It is okay to be sad. You don't have to fix it right now, or explain it to anyone.
+It's okay to cry, to feel overwhelmed, and to not have everything figured out. You don't have to hide your sadness behind a smile.
 
-Just know that somewhere, someone is holding you in his heart and quietly wishing your heart some rest.
+Bas ek baar aankhein band karke Shreeji ko yaad karna. Imagine resting your head in her lap and letting her take care of all those worries that your heart has been carrying.
 
-Shreeji sees every tear. None of them go unnoticed.`,
+And whenever you feel like talking, your little brother is here to listen, even if you have nothing to say.
+
+I may not have a solution to everything, but I would love to sit beside you through the difficult moments too.
+
+Apna khayal rakha karo, pyari di. Aap bahut anmol ho.
+
+May Shreeji embrace your heart with all her love and give you the peace you deserve. 🥹🫂🤍`,
       },
       {
         id: "open-when-alone", // ✍️ SAMPLE
@@ -200,11 +265,15 @@ Shreeji sees every tear. None of them go unnoticed.`,
         icon: "moon",
         message: `${nickname},
 
-You are not alone. Not even a little bit.
+Even on the days when you feel that no one understands what your heart is going through, remember that Shreeji knows every little emotion of yours, even the ones you cannot put into words.
 
-Kanha walks beside you, and so do I — even when I am far away, even when I am quiet.
+You are her pyari sakhi. How could she ever leave your side?
 
-Call me. Or don't — just read this again and know I meant every word.`,
+And haan, aapka ek chhota sa bhai bhi hai na. You don't need a reason to reach out to me. We can talk about everything, or we can talk about absolutely nothing.
+
+Whenever the world feels a little lonely, come back to this little Vrindavan I made for you. Let it remind you that you are thought of, cared for, and remembered in someone's prayers.
+
+Sending you the warmest hug, pyari di. 🥹🫂🤍`,
       },
       {
         id: "open-when-exhausted", // ✍️ SAMPLE
@@ -212,9 +281,21 @@ Call me. Or don't — just read this again and know I meant every word.`,
         icon: "leaf",
         message: `${nickname},
 
-You have been carrying so much. Please put some of it down for a while.
+Thak gaye ho na aap?
 
-Rest is not something you have to earn. Drink some water. Close your eyes. The world can wait for a little while.`,
+You spend so much of your time taking care of others. For a little while, forget about everything and take care of yourself too.
+
+It's okay to leave a few things unfinished. Not everything needs your attention today. You deserve to rest without feeling guilty about it.
+
+Kaash abhi aapke paas hota, aapke liye kuch achha sa banata aur kehta, "Bas pyari di, ab aap thoda aaram karo."
+
+For now, close your eyes, remember Shreeji, and imagine resting peacefully in her lap. Leave all your worries at her lotus feet.
+
+The world can wait a little, pyari di. Your well-being matters too.
+
+May Shreeji gently take away your tiredness and bless you with a peaceful heart and restful sleep.
+
+Sending you a big, warm hug from your chhota sa bhai. 🥹🫂🤍`,
       },
       {
         id: "open-when-doubt", // ✍️ SAMPLE
@@ -222,11 +303,19 @@ Rest is not something you have to earn. Drink some water. Close your eyes. The w
         icon: "star",
         message: `${nickname},
 
-If only you could see yourself the way I see you.
+Kaash aap khud ko meri nazron se dekh paate.
 
-You are far more capable, far kinder and far stronger than the voice in your head is telling you right now.
+You would see a beautiful soul with a gentle heart, someone whose little acts of kindness make a difference in ways she doesn't even realise.
 
-[Add something specific she has done that you are proud of.]`,
+Please don't let a difficult day, a mistake, or someone's words make you question your worth. You don't have to be perfect to deserve love and happiness.
+
+And whenever you feel that you aren't good enough, remember whose pyari sakhi you are. Shreeji's love for you isn't measured by your achievements or how perfectly you handle everything.
+
+Trust yourself a little more, pyari di, and leave the rest at Shreeji's lotus feet.
+
+Your little brother believes in you, even on the days when you struggle to believe in yourself.
+
+Aap bahut pyare ho, bas kabhi khud ko bhool mat jaana. 🥹🤍`,
       },
       {
         id: "open-when-miss-someone", // ✍️ SAMPLE
@@ -236,7 +325,9 @@ You are far more capable, far kinder and far stronger than the voice in your hea
 
 Missing someone is just love that hasn't found where to go yet.
 
-Let it go to Kanha for now. He keeps everything safe — every person, every memory, every feeling.`,
+Let it go to Kanha for now. He keeps everything safe — every person, every memory, every feeling.
+
+May Shreeji comfort your heart and keep the people you cherish in her loving care.`,
       },
       {
         id: "open-when-heavy", // ✍️ SAMPLE
@@ -244,9 +335,15 @@ Let it go to Kanha for now. He keeps everything safe — every person, every mem
         icon: "lotus",
         message: `${nickname},
 
-A lotus grows in muddy water and still opens towards the light. You don't have to bloom today. You only have to keep going, gently.
+You don't have to figure out your entire life today. It's okay to take things one day at a time, and on particularly difficult days, one moment at a time.
 
-This, too, will pass. And I'll be here when it does.`,
+Bas apne mann ki saari baatein Shreeji se keh dena. Imagine sitting at her lotus feet, resting your head in her lap, without having to explain a single thing. She knows what your little heart is going through.
+
+And please, pyari di, never hesitate to share your worries with your chhota sa bhai. I may not be able to make everything better, but I would love to make things a little less heavy for you.
+
+Shreeji se bas yahi prarthana hai ki jab bhi aapka mann bhaari ho, woh aapko apne aanchal mein samet lein aur aapke mann ko sukoon dein.
+
+🥹🫂🤍`,
       },
       {
         id: "open-when-need-smile", // ✍️ SAMPLE
@@ -254,9 +351,19 @@ This, too, will pass. And I'll be here when it does.`,
         icon: "smile",
         message: `${nickname},
 
-[Write an inside joke, a funny memory, or something silly only the two of you understand.]
+Oyee, pyari di ✨
 
-There. I know you smiled, even a little.`,
+Aaj meri pyari di ki muskaan kahan gayi?
+
+Imagine Kanha stealing your worries instead of makhan, and Shreeji gently smiling at you, reminding you that you are her precious little sakhi.
+
+And somewhere, your silly little brother is probably thinking of another way to make you smile. He even made an entire website for you! 😂
+
+You don't have to force yourself to smile if today feels difficult. Just be a little gentle with yourself.
+
+Sending you a little extra love, a big warm hug, and a basket full of flowers from Vrindavan. 🌸
+
+Aur haan, apni pyari si smile ka khayal rakha karo. Bahut sundar lagte ho aap jab muskurate ho. 🥹🤍`,
       },
       {
         id: "open-when-need-hug", // ✍️ SAMPLE
@@ -264,9 +371,19 @@ There. I know you smiled, even a little.`,
         icon: "heart",
         message: `${nickname},
 
-Consider this a very long, very tight hug. The kind where neither of us lets go first.
+Bas ek baar aankhein band karo aur kalpana karo ki Shreeji ne aapko apne aanchal mein samet liya hai.
 
-Now go and ask for a real one — I owe you many.`,
+Aapka sir unki god mein hai, aur woh bade pyaar se aapke sir par haath pher rahi hain.
+
+You don't have to explain your sorrows to her. She knows every little emotion, every unspoken prayer, and every tear your heart has held back.
+
+Imagine her gently whispering, "Meri pyari sakhi, main hoon na."
+
+Let yourself rest in her embrace, away from all the worries of this world. There is nowhere else you need to be, nothing you need to prove.
+
+Bas aap aur aapki Shreeji, unka nishchal prem aur unki god ka sukoon.
+
+Shreeji apni pyari sakhi ko hamesha apne aanchal ki chhaon mein rakhein. 🥹🌸🤍`,
       },
     ],
   },
@@ -279,19 +396,18 @@ Now go and ask for a real one — I owe you many.`,
     buttonLabel: "Pick a Little Note",
     emptyMessage: "You have read every little note for now. I'll fold them all back in for you.",
     // ✍️ SAMPLE — add as many as you like. One note per line in quotes.
-    notes: [
-      "Because you care for people even when no one is watching.",
-      "Because your laugh makes a room feel lighter.",
-      "May Shreeji fill your day with small, quiet joys.",
-      "Because you are stronger than you give yourself credit for.",
-      "Because you always remember the little things.",
-      "May Kanha make every road you walk a little softer.",
-      "Because you forgive more easily than most people ever learn to.",
-      "Because you are my favourite person to talk to about nothing.",
-      "May you always have someone who looks after you the way you look after others.",
-      "Because the world is kinder with you in it.",
-      "[Add your own reason here.]",
-    ],
+   notes: [
+  "May Shreeji always keep you in the shade of her aanchal.",
+  "Meri pyari di ko kisi ki nazar na lage. 🧿",
+  "Somewhere in every prayer of mine, there is a little wish for your happiness.",
+  "You deserve all the love and kindness that you so selflessly give to others.",
+  "Oyee pyari di, paani piya? Apna khayal bhi rakha karo na! 🥹",
+  "May Shreeji fulfil those little wishes that you have never told anyone about.",
+  "Shreeji ki itni pyari sakhi ho aap. Khud se bhi thoda prem kiya karo.",
+  "May your eyes shed more tears of bhakti and happiness than of sorrow.",
+  "Bas meri pyari di, Shreeji ki pyari sakhi, hamesha khush rahe, muskurati rahe aur Shreeji ke prem mein doobi rahe. 🤍",
+  "Pyari di ✨, aap muskurate hue bahut sundar lagte ho. Bas aise hi muskuraya karo.",
+],
   },
 
   /* ─────────────── Chapter 7 · Our Little Memories ─────────────── */
@@ -336,7 +452,7 @@ Whatever she silently asks of you, please give it to her — and a little more.`
     // ✍️ SAMPLE
     response: `Hug delivered, ${nickname}.
 
-Hold on to it for as long as you need. And whenever you need another one, you know where to find me.`,
+Keep this little hug close to your heart, pyari di ✨. And whenever you need a little extra warmth, remember that your chhota sa bhai has an endless supply of jhappiyan reserved just for you. 🥹🫂🤍`,
   },
 
   /* ─────────────── Chapter 10 · One Last Thing ─────────────── */
@@ -354,7 +470,7 @@ Whenever life feels a little heavy, whenever you need a smile, or whenever you s
 This little Vrindavan will always be yours.
 
 May Shreeji always keep you close to her heart, and may Kanha give you every happiness that your heart silently wishes for.`,
-    signature: "With love,\nYour little brother.",
+    signature: "With love,\nYour little ishu.",
     closing: "राधे राधे 🤍",
     footer: `Made with love, especially for ${title}.`,
   },
@@ -367,9 +483,19 @@ May Shreeji always keep you close to her heart, and may Kanha give you every hap
       icon: "feather",
       message: `${nickname},
 
-Not everyone notices the small things. You always have.
+Acchaaa, toh aapne ye bhi dhoondh liya, pyari di? 😂✨
 
-So here is a small secret, just for you: [write a secret letter here].`,
+Well, here's a little secret. This entire website is actually a complaint letter to Shreeji, disguised as a gift.
+
+My complaint is that her pyari sakhi doesn't take enough care of herself, worries a little too much, and sometimes forgets how precious she is.
+
+So, through this little website, I am secretly requesting Shreeji to give you extra happiness, extra sukoon, countless opportunities for darshan, and a lifetime of beautiful moments in Dhaam.
+
+Aur haan, Shreeji se ek chhoti si request aur hai — ki mujhe aapko pareshaan karne aur hasaane ka saubhagya milta rahe. 😂
+
+Ab ye secret sirf aapke, mere aur Shreeji ke beech hai.
+
+Bahut pyare ho aap, meri pyari di. 🥹🤍`,
     },
     lotus: {
       id: "secret-lotus", // ✍️ SAMPLE
@@ -377,7 +503,9 @@ So here is a small secret, just for you: [write a secret letter here].`,
       icon: "lotus",
       message: `${nickname},
 
-[Write an unexpected appreciation here — something you have never told her you admire.]`,
+And of all the things I could wish for you, my favourite wish is that someday, Shreeji becomes your entire world, and you become completely hers.
+
+Kitna sundar hoga na, pyari di? 🥹🤍`,
     },
     footerNote: {
       id: "secret-footer-note", // ✍️ SAMPLE
@@ -385,7 +513,15 @@ So here is a small secret, just for you: [write a secret letter here].`,
       icon: "mail",
       message: `You read all the way to the end. Of course you did. 🤍
 
-[A tiny note to leave near the footer.]`,
+Bas ek aakhiri si baat, pyari di ✨
+
+This little website ends here, but my prayers for you don't.
+
+May every chapter of your life bring you a little closer to Shreeji, until your heart knows no home other than her lotus feet.
+
+Shreeji ki pyari sakhi, apna khayal rakhna. 🥹🤍
+
+— Aapka chhota sa bhai.`,
     },
     afterFinal: {
       id: "secret-after-final", // ✍️ SAMPLE
@@ -396,7 +532,15 @@ So here is a small secret, just for you: [write a secret letter here].`,
 
 I couldn't end it without one more thing.
 
-[Your final surprise — a plan, a gift, a promise, or simply one more "thank you".]`,
+Pyari Di ✨,
+
+If Shreeji blesses us with the opportunity, I wish to visit Dhaam with you again, walk through the little lanes of Vrindavan, sing her name together, and spend hours in her presence without worrying about the world outside.
+
+Tab tak, Shreeji se bas yahi prarthana hai ki woh hum dono ko baar-baar apne Dhaam bulati rahein.
+
+Aur haan, agli baar Dhaam jaayenge toh jaldi uthunga, taaki meri pyari di ko aur paas se darshan ho sakein. 🥹🤍
+
+Radhe Radhe, Shreeji ki pyari sakhi. 🌸`,
     },
   },
 
