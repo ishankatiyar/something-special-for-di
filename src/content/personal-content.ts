@@ -69,23 +69,23 @@ export const content: SiteContent = {
         icon: "sparkles",
         message: `${nickname},
 
-You are special not because of something extraordinary you have done, but because of the beautiful person you are.
+What makes you so special is the beautiful love you carry in your heart for Shreeji.
 
-It's the gentleness in your heart, the innocence in your smile, the warmth in your words, and the way you care about others.
+It's the way your eyes light up at the mere mention of her name, the childlike happiness on your face after having darshan, and the way your heart finds joy in being in her Dhaam.
 
-It's the way your eyes light up when you talk about Shreeji, the happiness on your face after having darshan, and the love you carry in your heart for Kanha.
+I still remember seeing you after Radhavallabh Ju's darshan. There was something so beautiful about your happiness that day. Seeing you smile like that, I silently prayed that Shreeji would always keep you immersed in her prem.
 
-There is something so beautiful about seeing someone love Shreeji with such devotion.
+I admire the gentleness of your heart, the innocence of your devotion, and the little ways in which your love for Shreeji reflects in your kindness towards others.
 
-You are special because, without even trying, you made me feel the warmth of having an elder sister.
+Perhaps one of the most beautiful blessings Shreeji has given me is the opportunity to share this journey of bhakti with you and call you my pyari di.
 
-And Pyari Di, you don't have to do anything to be special. You don't have to be strong all the time, keep everyone happy, or have everything figured out. You are equally precious on the days when you are tired, quiet, confused, or simply not yourself.
+And even on the days when you feel unworthy, lost or distant from her, please remember that you are still her pyari sakhi. You don't have to earn her love by being perfect.
 
-I wish you could sometimes see yourself through my eyes. Perhaps then you would realise how precious a soul you are.
+I pray that your eyes always long for her darshan, your lips find sweetness in her naam, and your heart finds its eternal home at her lotus feet.
 
-Some relationships aren't given to us by birth but are gifted to us by Kanha. And I believe our bond is one of those beautiful little gifts.
+Bas Shreeji aapko apne prem mein itna dooba dein ki aapke mann mein unke siwa kisi aur cheez ki chah hi na rahe.
 
-You are my Pyari Di, and above all, Shreeji ki pyari sakhi. What could be more beautiful than that? 🥹🤍`,
+You are my pyari di, but before anything else, you are Shreeji ki pyari sakhi. And to me, there is nothing more beautiful than that. 🥹🌸🤍`,
       },
       {
         id: "things-i-never-tell-you", // ✍️ SAMPLE
@@ -95,23 +95,20 @@ You are my Pyari Di, and above all, Shreeji ki pyari sakhi. What could be more b
 
 There are so many little things I wish I could tell you, but somehow, I never find the right words.
 
-I never tell you how happy I get when I see you happy. I still remember how cheerful you were after having darshan of Radhavallabh Ju. Seeing that beautiful smile on your face made me happier than I could ever explain. I silently wished that Shreeji would always keep you that happy.
+I never tell you how happy it makes me to see you happy in Shreeji's presence. That day, after Radhavallabh Ju's darshan, I wished I could preserve that beautiful smile of yours forever.
 
-I never tell you how much your little gestures mean to me. A simple message from you, a little concern, or even a few words of reassurance can make an ordinary day feel a little better.
+I pray that whenever your heart feels heavy, her naam brings you peace. Whenever you feel alone, you feel the warmth of her presence. And whenever the world exhausts you, you find rest in her aanchal.
 
-Sometimes, I worry about you more than I express. I wonder whether you have rested enough, and whether something is bothering you that you haven't shared with anyone.
+I wish that someday, every tear that rolls down your cheeks is a tear of prem for Shreeji, every longing in your heart is for her darshan, and every little happiness brings you closer to her.
 
-I know I sometimes ask too many questions or send too many messages, and I hope I don't annoy you. It's just my little way of caring for you.
+I don't know what good deed of mine made Shreeji bless me with a sister like you, but I hope our bond always becomes a reason for both of us to remember her more.
 
-And perhaps the thing I tell you the least is how grateful I am to have you as my sister.
+And perhaps the most heartfelt prayer I have for you is something I rarely say aloud.
 
-I don't know what good I did for Kanha to bring such a beautiful soul into my life, but I will always be grateful to Him for letting our paths cross.
+Shreeji, meri pyari di ko kabhi apne charnon se door mat karna. Inhe apna banakar rakhna, inke mann mein apne liye prem badhate rehna, aur inhe apni seva ka saubhagya dena.
 
-Whenever I pray for you, I don't ask Shreeji for anything extraordinary. I simply ask her to take care of your heart, keep you close to her lotus feet, and never let that beautiful smile of yours fade away.
+Of all the beautiful things I could wish for you, Di, I wish for you to have Shreeji. Because in having her, you have everything. 🥹🤍
 
-You are precious, Pyari Di ✨. Perhaps much more than you realise.
-
-Bas Shreeji ki pyari sakhi hamesha khush rahe. That's all my heart wishes for. 🥹🤍
 `,
       },
       {
@@ -229,7 +226,7 @@ Aur mujhe hamesha aapka pyara sa chhota bhai bane rehne ka saubhagya mile. 🥹�
       { id: "p1", prayer: "May Shreeji always keep you close to her heart." },
       { id: "p2", prayer: "May Kanha protect your smile." },
       { id: "p3", prayer: "May your heart always find peace." },
-      { id: "p4", prayer: "May you receive the love you so freely give to others." },
+      { id: "p4", prayer: "May Shreeji always keep you sheltered in her aanchal." },
       { id: "p5", prayer: "May your difficult days bring you closer to Shreeji." },
       { id: "p6", prayer: "May you never feel alone in your journey." },
     ],
