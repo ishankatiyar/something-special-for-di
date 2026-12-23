@@ -53,7 +53,7 @@ export const content: SiteContent = {
     subtitle:
       "Some feelings are too precious for ordinary words, so I made a little world to hold them.",
     introduction:
-      "Sometimes, Kanha brings certain people into our lives without telling us how precious they are. Perhaps you are one of those little blessings in mine.",
+      "Perhaps the most beautiful blessing in life is when Shreeji, out of her boundless grace, awakens a little longing for herself in your heart. And slowly, her naam becomes your sweetest melody, her darshan becomes your greatest happiness, her seva becomes your deepest desire, and her lotus feet become the only home your soul ever wishes for. 🥹🌸🤍",
     scrollHint: "Walk a little further",
   },
 
