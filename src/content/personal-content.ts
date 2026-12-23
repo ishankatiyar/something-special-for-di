@@ -175,6 +175,10 @@ I wish you knew that you can share your worries with me without ever feeling lik
 
 And on the days when you forget how precious you are, I hope you remember that you are Shreeji ki pyari sakhi, loved and cherished beyond what words could ever express.
 
+And there's one little thing I don't think I've ever told you, Di. Whenever you call me "Ishu", it makes me feel so special. I don't know how to explain it, but there's something so warm and affectionate about hearing it from you. It's such a small thing, yet it makes my heart smile every single time.
+
+Thank you for making me feel like your chhota sa bhai in the sweetest little ways, without even realising it. 🥹🤍
+
 Bas apna bhi utna hi khayal rakha karo, pyari di, jitna aap dusron ka rakhti ho. 🥹🤍`,
       },
       {
