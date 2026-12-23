@@ -177,7 +177,7 @@ And on the days when you forget how precious you are, I hope you remember that y
 
 And there's one little thing I don't think I've ever told you, Di. Whenever you call me "Ishu", it makes me feel so special. I don't know how to explain it, but there's something so warm and affectionate about hearing it from you. It's such a small thing, yet it makes my heart smile every single time.
 
-Thank you for making me feel like your chhota sa bhai in the sweetest little ways, without even realising it. 🥹🤍
+Thank you for making me feel like your chhota sa bhai in the sweetest little ways, without even realising it. 
 
 Bas apna bhi utna hi khayal rakha karo, pyari di, jitna aap dusron ka rakhti ho. 🥹🤍`,
       },
@@ -210,8 +210,6 @@ I cannot promise to take away all your sorrows or make every difficult day easie
 I promise to celebrate your little joys, respect your silences, and never judge you for what you feel.
 
 You don't always have to be the caring elder sister. Sometimes, let your little brother take care of you too.
-
-No matter how busy life gets or where our journeys take us, I will always cherish this beautiful bond that Kanha has blessed us with.
 
 And whenever I stand before Shreeji, there will always be a little prayer for your happiness and well-being.
 
@@ -402,14 +400,17 @@ Shreeji apni pyari sakhi ko hamesha apne aanchal ki chhaon mein rakhein. 🥹�
    notes: [
   "May Shreeji always keep you in the shade of her aanchal.",
   "Meri pyari di ko kisi ki nazar na lage. 🧿",
-  "Somewhere in every prayer of mine, there is a little wish for your happiness.",
-  "You deserve all the love and kindness that you so selflessly give to others.",
+  "Pyari di, aaj Shreeji se apne mann ki saari baatein kari na?",
+  "Oyee di, zyada overthinking nahi karni. Shreeji hain na! 🤍",
   "Oyee pyari di, paani piya? Apna khayal bhi rakha karo na! 🥹",
   "May Shreeji fulfil those little wishes that you have never told anyone about.",
   "Shreeji ki itni pyari sakhi ho aap. Khud se bhi thoda prem kiya karo.",
   "May your eyes shed more tears of bhakti and happiness than of sorrow.",
   "Bas meri pyari di, Shreeji ki pyari sakhi, hamesha khush rahe, muskurati rahe aur Shreeji ke prem mein doobi rahe. 🤍",
   "Pyari di ✨, aap muskurate hue bahut sundar lagte ho. Bas aise hi muskuraya karo.",
+  "Pyari di, aapne khana toh time se khaya na? 👀",
+  "Di, agar kabhi mann udaas ho, toh Shreeji ko apne mann ki saari baatein bata dena.",
+  "Radhe Radhe, meri pyari di. This note has no purpose other than making you smile. 🤍",
 ],
   },
 
