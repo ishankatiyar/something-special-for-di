@@ -143,11 +143,13 @@ Thank You, Pyari Di ✨`,
         icon: "home",
         message: `${nickname},
 
-You don't always have to say something or do anything for me. Sometimes, just knowing that I have a sister like you brings me comfort.
+You don't always have to say something or do anything for me, pyari di. I simply feel grateful to Shreeji for blessing me with a sister with whom I can share my love for her.
 
-I hope you know that I cherish our bond deeply, and I will always be grateful to Shreeji for making you a part of my little world.
+More than anything, I wish for our bond to be rooted in Shreeji's prem. May we always remind each other of her, find happiness in talking about her, and encourage each other to walk closer to her lotus feet.
 
-Having you as my pyari di is a blessing I will never take for granted. 🥹🤍`,
+And if there is anything I truly wish to see in your life, it is Shreeji's grace unfolding in the most beautiful ways — your heart immersed in her prem, your eyes longing for her darshan, and your soul finding its home in her seva.
+
+Having you as my pyari di is a blessing, but seeing you become entirely Shreeji's would be an even greater one. 🥹🤍`,
       },
       {
         id: "little-things-i-appreciate", // ✍️ SAMPLE
